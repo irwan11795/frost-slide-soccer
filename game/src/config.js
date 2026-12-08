@@ -112,5 +112,5 @@ export const SCENES = {
   attack: { file: 'assets/scene-attack.jpg', ball: { x: 0.57, y: 0.831 } },
   shot: { file: 'assets/scene-shot.jpg', ball: { x: 0.537, y: 0.288 } },
   goal: { file: 'assets/scene-goal.jpg', ball: { x: 0.855, y: 0.713 } },
-  fulltime: { file: 'assets/scene-fulltime.jpg', ball: { x: 0.488, y: 0.754 } },
+  fulltime: { file: 'assets/scene-fulltime.jpg', ball: { x: 0.486, y: 0.897 } },
 };
